@@ -1,5 +1,5 @@
 # Topic: Sensor Security I
-## Paper title: BackDoor: Making Microphones Hear Inaudible Sounds.
+## Paper title: BackDoor: Making Microphones Hear Inaudible Sounds
 ***
 ### Summary:
 In this paper, researchers showed a way to record high frequency sounds (like 40kHz of range) by normal microphones while sound is inaudible to humans at the same time, since the human audible range is 20 kHz to 24 kHz for microphones. The basic concept behind the “BackDoor” technology is to utilize the non-linearities in hardware of microphones. In short, researchers create the experimental sound environment such that the signal creates a “shadow” in the audible frequency range after passing through the microphone’s non-linear diaphragm and power-amplifier.
@@ -10,5 +10,6 @@ In conclusion, this research let us discover various opportunities to tackle non
 
 ### Critique & Future Scope:
 As mentioned in this paper, “BackDoor” has various awesome applications but there are some limitations of this technology. The functionality of “BackDoor” can be misused easily. For instance, inaudible hearing aids can be used for any robbery. Since this system is capable to jam all the communication devices. It can be used to not let people to get emergency help by using their phone. Moreover, researchers proposed that by a small upgrade to this existing system, a secure system can be developed which would be more secure.
+
 While the ongoing work of this research is based on deeper understanding of the capabilities and applications of non-linearity of microphones, the future plan is to focus on generalization to other platforms, such as wireless radios and inertial sensors.
 
