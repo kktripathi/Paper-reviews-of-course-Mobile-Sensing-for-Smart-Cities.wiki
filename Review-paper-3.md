@@ -1,11 +1,18 @@
-# Topic: In-vehicle Sensing.
-## Paper: Detecting Driver Phone Use Leveraging Car Speakers.
+# Topic: In-vehicle Sensing
+## Paper title: Detecting Driver Phone Use Leveraging Car Speakers
+
+***
+
 ### Summary:
 In this paper, researchers developed a driver mobile phone use detection system which needs only some software modifications on smartphones. It is possible by using the present infrastructure of car speakers connected with Bluetooth. If we talk about its functionality, this system detects driver phone use by calculating the range between the car’s speakers and the mobile phone. Researchers developed an audio based relative ranging technique to calculate the range. In this system, the smartphone plays and records a discreetly developed audio signal via car’s speakers. This specially developed audio signal is unobtrusive as well as durable to background noise and noise distraction while car is moving or in speed. Writers claims that the algorithm and techniques used in this paper, achieves high accuracy under heavy multipath in-car environments by using sequential change-point detection to detect the first arriving signal.
+
 In the first step of the experiment, the beeps are spaced temporarily across the all directions inside the car. i.e. left, right along with front and rear (if available) speakers. After the step one, researchers considered a change-point detection system based on sequence to time their arrival, and after that used a different method for the distance calculation of the phone’s distance from the center of the car. By these differences, a driver or a passenger classification can be access. Moreover, for the validation of the research approaches, researchers conducted the experiment with two different types of smartphones and two different cars. As a result, they found that their customized beeps were undetectable to most users, yet still functioning well in those two cars. In addition to this, the customized beeps were also vigorous to sounds such as music, wind or any type of noise distraction which occurs in the background. The benefits of this research include that the signal processing did not need excessive computational resources, claimed by the researchers. Finally, in result, researchers got 90% classification accuracy in heavy multi-path environment of the car and 95% accuracy in idle/standard situation. Additionally, on the order of few percent, they had a low false positive rate.
+
 In sum, this system is very practical nowadays with the cars having a Bluetooth system. It enables a first-generation system of detecting driver phone use through a smartphone application. The benefits include the use of existing speakers without any additional hardware which means that this system is cost efficient and very useful. Experiment with use of 2 phones and 2 cars validate the generality of the research.
 
 ### Critique & Future Scope:
 Firstly, if we see the limitations of this system, very first question arises that what if phone is muffled by a bag or any winter coat by which we face the connectivity issue along with the weak beep sound causing the inaccuracy. 
+
 Secondly, what if driver puts the phone on any empty passenger seat where any random text or incoming phone call can distract the driver which can lead to any accident.
+
 Lastly, why not fade music to lower the complexity also testing all positions in all conditions. Moreover, anyone can argue about the significance of using this application. For the future work, including the different type of vehicle and communication devices can give a different directions and future research ideas of this research. Development of a dedicated system with self-calibration ability can be proposed to extend the research to overcome from the main limitations of this research.
