@@ -1,4 +1,6 @@
-# Welcome to the Paper review wiki for course CS 795/895: Mobile Sensing for Smart Cities | Fall 2017
+# Welcome to the Paper review wiki for course CS 795/895: Mobile Sensing for Smart Cities
+
+Fall 2017
 
 ***
 _This course is taught by [Dr. Shubham Jain](http://www.cs.odu.edu/~jain/), Department of Computer Science, Old Dominion University, Norfolk, Virginia_
