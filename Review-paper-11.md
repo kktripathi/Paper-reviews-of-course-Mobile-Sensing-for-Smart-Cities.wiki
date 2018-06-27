@@ -1,13 +1,17 @@
-Topic:
-IoT.
-Paper:
-FarmBeats: An IoT Platform for Data-Driven Agriculture
-Summary:
+# Topic: IoT
+## Paper topic: FarmBeats: An IoT Platform for Data-Driven Agriculture
+
+***
+
+### Summary:
 	This paper presents an IoT platform for data-driven agriculture called as FarmBeats. With its low-cost specialty, FarmBeats helps to increase agriculture productivity in various ways like increasing yields, by decreasing the input cost, and farming loss reductions. This end-to-end IoT platform is capable to collect data consistently by various sensors with separate bandwidths. These sensors are- drones, soil sensors, and cameras. In detail, researchers used the DJI drones, particle photons with moisture, temperature, pH sensors, IP cameras to capture infrared (IR) imagery as well as for the monitoring. FarmBeats are also capable to work in farm related interruption like bad weather conditions, power and internet outrages. Additionally, for the continuous data storage and long-term cross-farm analytics, it provides the cloud integration. Researchers used the Azure storage and IoT suite as the cloud components. To conduct the experiment, they used FarmBeats in two farms at Essex, NY and Carnation, WA in the United States for over the six months. Where the farm sizes were 100 acres and 5 acres respectively. For the experiments, they used 10 sensor types, 3 camera types and 3 drone versions and deployed more than 100 sensors and around 10 cameras. In this experiment, they collected more than 10 million sensor measurements, 0.5 million images along with 100 drone surveys. 
 
 Researchers implemented three applications for the farmers viz. precision agriculture, temperature and humidity monitoring in food storage, and animal shelter monitoring. Researchers claim that they provide solution of three main challenges of farms-
+
 **Internet connectivity:** sensor’s distance from the farmer’s home internet connection and obstruction by crops or canopies are the mail challenges regarding internet connectivity for the FarmBeats’ proper function. To overcome with this issue, researchers proposed the idea to use TV white spaces which basically can provide long-range connectivity. Additionally, it can travel through crops and canopies because of its low frequencies. Their large chunks are available in rural areas which can support large bandwidth.
+
 **Power availability:**  Battery power and bad weather conditions like cloud, rain, and snow are the issues related to power availability. For example, solar powered batteries get 30% downtime in cloudy months. Sometimes sensor miss important data like flood monitoring due to the power outrage. Researchers provide the solution to deal with weather-based power availability by considering a fact that weather is predictable. They propose to use weather forecast to predict solar energy output and to ration the load to fit within the power budget.
+
 **Limited sensor placement:** The challenges of limited resources include some physical constraints due to farming practices and cost of sensor’s deployment and maintenance because it is very expensive to deploy and maintain. Additionally, getting the proper coverage with the sparse sensor deployment is also a challenge. For the solution of these challenges, researchers propose to use drones to enhance spatial coverage because drone are cheap, automatic and can collect visual data by covering large areas quickly.
 
 In conclusion, FarmBeats is a low cost, first end to end IoT system for environments constrained by limited internet connectivity, power variability, and sparse sensor deployment. It acts as a good tool to enhance farm and farmer productivity. It is used by farmers for applications beyond precision farming.
