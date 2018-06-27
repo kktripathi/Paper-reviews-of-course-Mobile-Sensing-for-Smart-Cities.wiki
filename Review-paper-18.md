@@ -1,5 +1,5 @@
 # Topic: Backscatter
-## Paper topic: Ambient Backscatter: Wireless Communication Out of Thin Air
+## Paper title: Ambient Backscatter: Wireless Communication Out of Thin Air
 
 ***
 
