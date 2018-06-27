@@ -12,7 +12,9 @@ For the testing, researchers evaluated this system across three environments wit
 * pedestrian counting
 
 From these above-mentioned applications, researchers tried to get answers like, how does the mobility-aware scheduling system perform in comparison to traditional scheduling schemes, “Panoptes “performance with steering and network latency, and system’s accuracy along with the finding of factors which affect the performance of the system.
+
 In result, with the consideration of all possible factors like sensitivity to latency, prediction performance, and scaling to multiple virtual views etc., researchers found that this system is successfully capable to capture up to 80% more motion events than with a fixed camera, with motion prediction and mobility-aware scheduling.	
 ### Critique:
 Firstly, mobility-aware scheduling may not apply if more cameras are equipped with a high resolution 360 lens where compute capability, network and steering delays become in-significant. Secondly, re-identification of an object is not possible after steering and any captured motion is classified as the anticipated motion. Additionally, with the current implementation, Panoptes is not capable enough to distinguish between various objects in the view lies with the application. General limitation includes the use of this application is rainy scenario.
+
 Overall, Panoptes gives us an opportunity to use cameras for various analytics applications rather than using them traditionally - just for a single application. Moreover, Panoptes proves that existing cameras can be used in broad manner.
